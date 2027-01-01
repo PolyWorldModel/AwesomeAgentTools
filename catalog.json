@@ -1,0 +1,1153 @@
+{
+  "edition": 2026,
+  "tools": [
+    {
+      "name": "Activepieces",
+      "category": "Workflow automation",
+      "entry": "Web",
+      "url": "https://github.com/activepieces/activepieces",
+      "use": "Connect app triggers and actions in a visual workflow."
+    },
+    {
+      "name": "Agent Browser",
+      "category": "Browsers and devices",
+      "entry": "CLI",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "use": "Navigate pages from a shell using snapshots and element references."
+    },
+    {
+      "name": "Agent Device",
+      "category": "Browsers and devices",
+      "entry": "CLI",
+      "url": "https://github.com/callstack/agent-device",
+      "use": "Inspect a mobile app and replay interactions on a device or simulator."
+    },
+    {
+      "name": "Agent Zero",
+      "category": "Personal agents",
+      "entry": "App",
+      "url": "https://github.com/agent0ai/agent-zero",
+      "use": "Run an agent in a Linux workspace and take over when needed."
+    },
+    {
+      "name": "Agno",
+      "category": "Agent frameworks",
+      "entry": "Python",
+      "url": "https://github.com/agno-agi/agno",
+      "use": "Build teams of agents with shared knowledge and persistent session state."
+    },
+    {
+      "name": "AI SDK",
+      "category": "Agent frameworks",
+      "entry": "TypeScript",
+      "url": "https://github.com/vercel/ai",
+      "use": "Stream model output and tool interactions into a web application."
+    },
+    {
+      "name": "Aider",
+      "category": "Coding agents",
+      "entry": "CLI",
+      "url": "https://github.com/Aider-AI/aider",
+      "use": "Pair with a model on a selected set of files and track changes through Git."
+    },
+    {
+      "name": "Anthropic Skills",
+      "category": "Software delivery",
+      "entry": "Skills",
+      "url": "https://github.com/anthropics/skills",
+      "use": "Package instructions and examples for tasks an agent repeats."
+    },
+    {
+      "name": "Antigravity CLI",
+      "category": "Coding agents",
+      "entry": "CLI",
+      "url": "https://github.com/google-antigravity/antigravity-cli",
+      "use": "Run Google’s coding agent in a terminal or over SSH."
+    },
+    {
+      "name": "arXiv MCP",
+      "category": "Search and research",
+      "entry": "MCP",
+      "url": "https://github.com/blazickjp/arxiv-mcp-server",
+      "use": "Find papers and read specific LaTeX sections when the source is available."
+    },
+    {
+      "name": "Axum",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://github.com/tokio-rs/axum",
+      "use": "Build asynchronous HTTP services in Rust."
+    },
+    {
+      "name": "Base UI",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://base-ui.com/",
+      "use": "Build accessible React interfaces with unstyled components."
+    },
+    {
+      "name": "Beads",
+      "category": "Software delivery",
+      "entry": "CLI",
+      "url": "https://github.com/gastownhall/beads",
+      "use": "Keep dependencies and unfinished work across coding sessions in an issue graph."
+    },
+    {
+      "name": "Better Auth",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://www.better-auth.com/",
+      "use": "Add sign-in and session management to TypeScript apps."
+    },
+    {
+      "name": "Brave Search MCP",
+      "category": "Search and research",
+      "entry": "MCP",
+      "url": "https://github.com/brave/brave-search-mcp-server",
+      "use": "Search the web, news and local results with a Brave API account."
+    },
+    {
+      "name": "Browser Use",
+      "category": "Browsers and devices",
+      "entry": "Python",
+      "url": "https://github.com/browser-use/browser-use",
+      "use": "Turn a task description into a sequence of browser actions."
+    },
+    {
+      "name": "Caddy",
+      "category": "Hosting and networking",
+      "entry": "Supporting",
+      "url": "https://caddyserver.com/",
+      "use": "Serve sites and proxy requests with automatic HTTPS."
+    },
+    {
+      "name": "Chroma",
+      "category": "Retrieval and memory",
+      "entry": "SDK",
+      "url": "https://github.com/chroma-core/chroma",
+      "use": "Create and query embedding collections from application code."
+    },
+    {
+      "name": "Chrome DevTools MCP",
+      "category": "Browsers and devices",
+      "entry": "MCP",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "use": "Inspect console output, network requests and performance while debugging Chrome."
+    },
+    {
+      "name": "Claude Agent SDK",
+      "category": "Agent frameworks",
+      "entry": "Python",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python",
+      "use": "Embed Claude Code's tool loop inside a Python application."
+    },
+    {
+      "name": "Claude Code",
+      "category": "Coding agents",
+      "entry": "CLI",
+      "url": "https://github.com/anthropics/claude-code",
+      "use": "Explore a codebase, edit related files and run project checks in one session."
+    },
+    {
+      "name": "Cline",
+      "category": "Coding agents",
+      "entry": "IDE",
+      "url": "https://github.com/cline/cline",
+      "use": "Inspect an agent's file edits and commands alongside the code in your editor."
+    },
+    {
+      "name": "Cloudflare",
+      "category": "Hosting and networking",
+      "entry": "Supporting",
+      "url": "https://developers.cloudflare.com/",
+      "use": "Deploy agent APIs and background jobs with Workers, D1, KV, R2 and Queues."
+    },
+    {
+      "name": "Codex CLI",
+      "category": "Coding agents",
+      "entry": "CLI",
+      "url": "https://github.com/openai/codex",
+      "use": "Delegate a repository change from the terminal and review the resulting diff."
+    },
+    {
+      "name": "ComfyUI",
+      "category": "Voice and media",
+      "entry": "Web",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "use": "Build a repeatable node-based workflow for image generation and editing."
+    },
+    {
+      "name": "Composio",
+      "category": "MCP and app integrations",
+      "entry": "SDK",
+      "url": "https://github.com/ComposioHQ/composio",
+      "use": "Connect each user’s agent to their own app accounts."
+    },
+    {
+      "name": "Context7",
+      "category": "Search and research",
+      "entry": "MCP",
+      "url": "https://github.com/upstash/context7",
+      "use": "Look up library documentation and examples for a specific dependency."
+    },
+    {
+      "name": "Crawl4AI",
+      "category": "Search and research",
+      "entry": "Python",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "use": "Control crawling and extraction in Python for a custom document pipeline."
+    },
+    {
+      "name": "CrewAI",
+      "category": "Agent frameworks",
+      "entry": "Python",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "use": "Assign work to agents with distinct roles and coordinate their tasks."
+    },
+    {
+      "name": "CUKTECH 25 Power Bank SE",
+      "category": "Hardware",
+      "entry": "Supporting",
+      "url": "https://cuktech.com.cn/products/lpb252n.html",
+      "use": "Power a laptop or tablet away from an outlet."
+    },
+    {
+      "name": "Dagger",
+      "category": "Software delivery",
+      "entry": "SDK",
+      "url": "https://github.com/dagger/dagger",
+      "use": "Run the same build and test pipeline locally and in CI."
+    },
+    {
+      "name": "Deep Agents",
+      "category": "Agent frameworks",
+      "entry": "SDK",
+      "url": "https://github.com/langchain-ai/deepagents",
+      "use": "Build agents with a planner, file tools and subagents."
+    },
+    {
+      "name": "DeepEval",
+      "category": "Evaluation and tracing",
+      "entry": "Python",
+      "url": "https://github.com/confident-ai/deepeval",
+      "use": "Write assertions for model outputs and run them alongside Python tests."
+    },
+    {
+      "name": "Dify",
+      "category": "Workflow automation",
+      "entry": "Web",
+      "url": "https://github.com/langgenius/dify",
+      "use": "Build a knowledge-backed assistant and publish its workflow as an API."
+    },
+    {
+      "name": "Docker Compose",
+      "category": "Hosting and networking",
+      "entry": "Supporting",
+      "url": "https://docs.docker.com/compose/",
+      "use": "Define and run services in multi-container applications."
+    },
+    {
+      "name": "Docling",
+      "category": "Documents and data",
+      "entry": "Python",
+      "url": "https://github.com/docling-project/docling",
+      "use": "Preserve document layout when splitting text for retrieval."
+    },
+    {
+      "name": "Drizzle",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://orm.drizzle.team/",
+      "use": "Query relational databases with typed TypeScript schemas."
+    },
+    {
+      "name": "DSPy",
+      "category": "Agent frameworks",
+      "entry": "Python",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "use": "Optimize a multi-step language program against examples and a metric."
+    },
+    {
+      "name": "DuckDB",
+      "category": "Documents and data",
+      "entry": "SQL",
+      "url": "https://github.com/duckdb/duckdb",
+      "use": "Query local CSV and Parquet files without provisioning a database server."
+    },
+    {
+      "name": "E2B",
+      "category": "Inference and execution",
+      "entry": "SDK",
+      "url": "https://github.com/e2b-dev/E2B",
+      "use": "Provision a cloud sandbox for each code execution session."
+    },
+    {
+      "name": "Ego Lite",
+      "category": "Browsers and devices",
+      "entry": "Browser",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "use": "Work with an agent in a signed-in browser tab."
+    },
+    {
+      "name": "faster-whisper",
+      "category": "Voice and media",
+      "entry": "Python",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "use": "Run Whisper models through CTranslate2 with configurable compute precision."
+    },
+    {
+      "name": "FastMCP",
+      "category": "MCP and app integrations",
+      "entry": "Python",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "use": "Expose Python functions as tools or build a client for an existing server."
+    },
+    {
+      "name": "FFmpeg",
+      "category": "Voice and media",
+      "entry": "CLI",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "use": "Trim and convert recordings into formats accepted by downstream tools."
+    },
+    {
+      "name": "Firecrawl",
+      "category": "Search and research",
+      "entry": "API",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "use": "Turn a site into Markdown or structured records for an ingestion pipeline."
+    },
+    {
+      "name": "Gin",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://gin-gonic.com/",
+      "use": "Build HTTP APIs in Go."
+    },
+    {
+      "name": "GitHub CLI",
+      "category": "Software delivery",
+      "entry": "CLI",
+      "url": "https://github.com/cli/cli",
+      "use": "Return issues, pull requests and CI results as JSON to a shell-based agent."
+    },
+    {
+      "name": "GitHub Copilot CLI",
+      "category": "Coding agents",
+      "entry": "CLI",
+      "url": "https://github.com/GitHub/copilot-cli",
+      "use": "Use Copilot to navigate a repository and run shell commands."
+    },
+    {
+      "name": "GitHub MCP Server",
+      "category": "Software delivery",
+      "entry": "MCP",
+      "url": "https://github.com/github/github-mcp-server",
+      "use": "Connect an MCP client to GitHub issues, pull requests and repository files."
+    },
+    {
+      "name": "Google ADK",
+      "category": "Agent frameworks",
+      "entry": "Python",
+      "url": "https://github.com/google/adk-python",
+      "use": "Build and evaluate agents that call tools and delegate tasks."
+    },
+    {
+      "name": "Google Workspace MCP",
+      "category": "MCP and app integrations",
+      "entry": "MCP",
+      "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "use": "Search Gmail, check calendars and read files in Google Drive."
+    },
+    {
+      "name": "goose",
+      "category": "Personal agents",
+      "entry": "App",
+      "url": "https://github.com/aaif-goose/goose",
+      "use": "Combine a local assistant with extensions for files, research and routine work."
+    },
+    {
+      "name": "Graphiti",
+      "category": "Retrieval and memory",
+      "entry": "Python",
+      "url": "https://github.com/getzep/graphiti",
+      "use": "Track how facts and relationships change over time."
+    },
+    {
+      "name": "Haystack",
+      "category": "Retrieval and memory",
+      "entry": "Python",
+      "url": "https://github.com/deepset-ai/haystack",
+      "use": "Build a retrieval pipeline with explicit search and ranking components."
+    },
+    {
+      "name": "Hermes Agent",
+      "category": "Personal agents",
+      "entry": "CLI",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "use": "Carry skills and context between sessions and schedule recurring tasks."
+    },
+    {
+      "name": "Himalaya",
+      "category": "MCP and app integrations",
+      "entry": "CLI",
+      "url": "https://github.com/pimalaya/himalaya",
+      "use": "Filter email from the terminal and pass JSON results to an agent."
+    },
+    {
+      "name": "Hono",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://hono.dev/",
+      "use": "Build lightweight HTTP APIs for JavaScript runtimes and edge services."
+    },
+    {
+      "name": "iMCP",
+      "category": "MCP and app integrations",
+      "entry": "macOS",
+      "url": "https://github.com/mattt/iMCP",
+      "use": "Make selected Apple apps available to a compatible assistant on your Mac."
+    },
+    {
+      "name": "Jetpack Compose",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://developer.android.com/compose",
+      "use": "Build native Android interfaces in Kotlin."
+    },
+    {
+      "name": "Jina Reader",
+      "category": "Search and research",
+      "entry": "API",
+      "url": "https://github.com/Jina-ai/reader",
+      "use": "Turn a public URL into readable text for an agent."
+    },
+    {
+      "name": "Kimi Code CLI",
+      "category": "Coding agents",
+      "entry": "CLI",
+      "url": "https://github.com/MoonshotAI/kimi-code",
+      "use": "Edit code with Kimi and use shell output to guide the next change."
+    },
+    {
+      "name": "LangChain",
+      "category": "Agent frameworks",
+      "entry": "SDK",
+      "url": "https://github.com/langchain-ai/langchain",
+      "use": "Combine models and tools from different providers in an agent loop."
+    },
+    {
+      "name": "Langfuse",
+      "category": "Evaluation and tracing",
+      "entry": "Web",
+      "url": "https://github.com/langfuse/langfuse",
+      "use": "Follow a failed run across model calls, tool steps, latency and cost."
+    },
+    {
+      "name": "LangGraph",
+      "category": "Agent frameworks",
+      "entry": "SDK",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "use": "Pause a stateful workflow for approval and resume it from a checkpoint."
+    },
+    {
+      "name": "Lark CLI",
+      "category": "MCP and app integrations",
+      "entry": "CLI",
+      "url": "https://github.com/larksuite/cli",
+      "use": "Work with Feishu or Lark documents, messages and calendars from a script."
+    },
+    {
+      "name": "Letta",
+      "category": "Retrieval and memory",
+      "entry": "SDK",
+      "url": "https://github.com/letta-ai/letta",
+      "use": "Keep agent state and editable memory blocks across conversations."
+    },
+    {
+      "name": "LightRAG",
+      "category": "Retrieval and memory",
+      "entry": "Python",
+      "url": "https://github.com/HKUDS/LightRAG",
+      "use": "Explore retrieval that combines entity relationships with text matching."
+    },
+    {
+      "name": "LiteLLM",
+      "category": "Inference and execution",
+      "entry": "Gateway",
+      "url": "https://github.com/BerriAI/litellm",
+      "use": "Route calls from several applications through a shared model gateway."
+    },
+    {
+      "name": "LiveKit Agents",
+      "category": "Voice and media",
+      "entry": "SDK",
+      "url": "https://github.com/LiveKit/agents",
+      "use": "Connect a real-time voice agent to participants in a media room."
+    },
+    {
+      "name": "llama.cpp",
+      "category": "Inference and execution",
+      "entry": "CLI",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "use": "Run GGUF models with control over quantization and hardware offload."
+    },
+    {
+      "name": "LlamaIndex",
+      "category": "Retrieval and memory",
+      "entry": "SDK",
+      "url": "https://github.com/run-llama/llama_index",
+      "use": "Connect document ingestion, indexing and retrieval to an agent."
+    },
+    {
+      "name": "LobeHub",
+      "category": "Personal agents",
+      "entry": "Web",
+      "url": "https://github.com/lobehub/lobehub",
+      "use": "Organize assistants and knowledge into a shared workspace."
+    },
+    {
+      "name": "Logitech MX Anywhere 3S",
+      "category": "Hardware",
+      "entry": "Supporting",
+      "url": "https://www.logitech.com/en-us/products/mice/mx-anywhere-3s.html",
+      "use": "Control a laptop or desktop with a compact wireless mouse."
+    },
+    {
+      "name": "Longbridge NSH",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://nsh.dev/",
+      "use": "Build native applications with a Rust shell and a TSX user interface."
+    },
+    {
+      "name": "Mac mini",
+      "category": "Hardware",
+      "entry": "Supporting",
+      "url": "https://www.apple.com/mac-mini/specs/",
+      "use": "Keep a compact Mac online as a local host."
+    },
+    {
+      "name": "MacBook",
+      "category": "Hardware",
+      "entry": "Supporting",
+      "url": "https://www.apple.com/mac/",
+      "use": "Run a mobile development environment on macOS."
+    },
+    {
+      "name": "MarkItDown",
+      "category": "Documents and data",
+      "entry": "Python",
+      "url": "https://github.com/microsoft/markitdown",
+      "use": "Convert Office files and PDFs to Markdown."
+    },
+    {
+      "name": "Mastra",
+      "category": "Agent frameworks",
+      "entry": "TypeScript",
+      "url": "https://github.com/mastra-ai/mastra",
+      "use": "Combine agents, workflows and memory in a TypeScript service."
+    },
+    {
+      "name": "MCP Inspector",
+      "category": "MCP and app integrations",
+      "entry": "Web",
+      "url": "https://github.com/modelcontextprotocol/inspector",
+      "use": "List tools and inspect requests and responses while developing a server."
+    },
+    {
+      "name": "MCP Toolbox for Databases",
+      "category": "MCP and app integrations",
+      "entry": "MCP",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "use": "Expose predefined database queries as tools for agents."
+    },
+    {
+      "name": "mcporter",
+      "category": "MCP and app integrations",
+      "entry": "CLI",
+      "url": "https://github.com/openclaw/mcporter",
+      "use": "Call MCP tools from a shell or generate a typed client for a script."
+    },
+    {
+      "name": "Mem0",
+      "category": "Retrieval and memory",
+      "entry": "SDK",
+      "url": "https://github.com/mem0ai/mem0",
+      "use": "Recall user preferences across sessions."
+    },
+    {
+      "name": "Microsoft 365 MCP",
+      "category": "MCP and app integrations",
+      "entry": "MCP",
+      "url": "https://github.com/Softeria/ms-365-mcp-server",
+      "use": "Connect a client to Outlook and other Microsoft Graph services."
+    },
+    {
+      "name": "MinerU",
+      "category": "Documents and data",
+      "entry": "CLI",
+      "url": "https://github.com/opendatalab/MinerU",
+      "use": "Extract equations, figures and tables from layout-heavy research papers."
+    },
+    {
+      "name": "mini-swe-agent",
+      "category": "Software delivery",
+      "entry": "Python",
+      "url": "https://github.com/SWE-agent/mini-swe-agent",
+      "use": "Study or customize a small issue-solving loop driven by shell commands."
+    },
+    {
+      "name": "Mos",
+      "category": "Desktop utilities",
+      "entry": "Supporting",
+      "url": "https://mos.caldis.me/",
+      "use": "Smooth mouse-wheel scrolling on macOS."
+    },
+    {
+      "name": "Motion",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://motion.dev/",
+      "use": "Animate transitions and gestures in web interfaces."
+    },
+    {
+      "name": "n8n",
+      "category": "Workflow automation",
+      "entry": "Web",
+      "url": "https://github.com/n8n-io/n8n",
+      "use": "Connect triggers, app actions and agent steps in a visual workflow."
+    },
+    {
+      "name": "ntfy",
+      "category": "Workflow automation",
+      "entry": "HTTP",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "use": "Send a completion or failure notification to a subscribed device."
+    },
+    {
+      "name": "object_store",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://github.com/apache/arrow-rs-object-store",
+      "use": "Access local files and cloud object stores through a common Rust API."
+    },
+    {
+      "name": "Obsidian MCP",
+      "category": "MCP and app integrations",
+      "entry": "MCP",
+      "url": "https://github.com/MarkusPfundstein/mcp-obsidian",
+      "use": "Search and update a vault through Obsidian's Local REST API plugin."
+    },
+    {
+      "name": "Ollama",
+      "category": "Inference and execution",
+      "entry": "CLI",
+      "url": "https://github.com/ollama/ollama",
+      "use": "Start a local model endpoint for a desktop assistant or prototype."
+    },
+    {
+      "name": "Open WebUI",
+      "category": "Personal agents",
+      "entry": "Web",
+      "url": "https://github.com/open-webui/open-webui",
+      "use": "Give a team a browser interface to models and document collections."
+    },
+    {
+      "name": "OpenAI Agents SDK",
+      "category": "Agent frameworks",
+      "entry": "Python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "use": "Coordinate tools, handoffs and guardrails while tracing a run."
+    },
+    {
+      "name": "OpenClaw",
+      "category": "Personal agents",
+      "entry": "App",
+      "url": "https://github.com/openclaw/openclaw",
+      "use": "Reach a personal assistant through the messaging channels you already use."
+    },
+    {
+      "name": "OpenCode",
+      "category": "Coding agents",
+      "entry": "CLI",
+      "url": "https://github.com/anomalyco/opencode",
+      "use": "Switch between planning and editing with your preferred model provider."
+    },
+    {
+      "name": "OpenHands",
+      "category": "Software delivery",
+      "entry": "App",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "use": "Give an issue to a development agent working in a separate workspace."
+    },
+    {
+      "name": "OpenSandbox",
+      "category": "Inference and execution",
+      "entry": "SDK",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "use": "Manage execution sandboxes on infrastructure your team operates."
+    },
+    {
+      "name": "OPPO Pad Mini",
+      "category": "Hardware",
+      "entry": "Supporting",
+      "url": "https://store.oppo.com/cn/app/product/index?skuId=39996",
+      "use": "Review documents and monitor dashboards on a compact tablet."
+    },
+    {
+      "name": "OrbStack",
+      "category": "Hosting and networking",
+      "entry": "Supporting",
+      "url": "https://docs.orbstack.dev/",
+      "use": "Run containers and Linux machines on macOS."
+    },
+    {
+      "name": "Oxc",
+      "category": "Build and test",
+      "entry": "Supporting",
+      "url": "https://oxc.rs/",
+      "use": "Lint and format JavaScript and TypeScript with oxlint and oxfmt."
+    },
+    {
+      "name": "Pandoc",
+      "category": "Documents and data",
+      "entry": "CLI",
+      "url": "https://github.com/jgm/pandoc",
+      "use": "Export an agent's Markdown draft to Word, HTML or another delivery format."
+    },
+    {
+      "name": "pgmq",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://github.com/pgmq/pgmq",
+      "use": "Queue background jobs directly in PostgreSQL."
+    },
+    {
+      "name": "Phoenix",
+      "category": "Evaluation and tracing",
+      "entry": "Web",
+      "url": "https://github.com/arize-ai/phoenix",
+      "use": "Inspect OpenTelemetry traces and evaluate individual spans in a pipeline."
+    },
+    {
+      "name": "Pi",
+      "category": "Coding agents",
+      "entry": "CLI",
+      "url": "https://github.com/earendil-works/pi",
+      "use": "Customize a minimal coding agent with extensions and a terminal interface."
+    },
+    {
+      "name": "Pigsty",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://github.com/pgsty/pigsty",
+      "use": "Deploy, monitor and manage PostgreSQL installations."
+    },
+    {
+      "name": "Pipecat",
+      "category": "Voice and media",
+      "entry": "Python",
+      "url": "https://github.com/pipecat-ai/pipecat",
+      "use": "Compose speech recognition, model and playback stages in a streaming pipeline."
+    },
+    {
+      "name": "Playwright",
+      "category": "Build and test",
+      "entry": "Supporting",
+      "url": "https://playwright.dev/docs/intro",
+      "use": "Automate cross-browser actions and test web applications end to end."
+    },
+    {
+      "name": "Playwright MCP",
+      "category": "Browsers and devices",
+      "entry": "MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "use": "Give an MCP client browser actions based on page accessibility snapshots."
+    },
+    {
+      "name": "pnpm",
+      "category": "Build and test",
+      "entry": "Supporting",
+      "url": "https://pnpm.io/",
+      "use": "Manage JavaScript packages with shared dependency storage."
+    },
+    {
+      "name": "PostgreSQL 17",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://www.postgresql.org/",
+      "use": "Store structured application data and query it with SQL."
+    },
+    {
+      "name": "Prefect",
+      "category": "Workflow automation",
+      "entry": "Python",
+      "url": "https://github.com/PrefectHQ/prefect",
+      "use": "Schedule Python data tasks and inspect failures and retries."
+    },
+    {
+      "name": "Promptfoo",
+      "category": "Evaluation and tracing",
+      "entry": "CLI",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "use": "Run regression tests across prompts and models."
+    },
+    {
+      "name": "Pydantic AI",
+      "category": "Agent frameworks",
+      "entry": "Python",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "use": "Validate an agent's output against typed Python models before using it downstream."
+    },
+    {
+      "name": "Qdrant",
+      "category": "Retrieval and memory",
+      "entry": "Service",
+      "url": "https://github.com/qdrant/qdrant",
+      "use": "Serve vector search with filters over metadata such as tenant or date."
+    },
+    {
+      "name": "Qwen Code",
+      "category": "Coding agents",
+      "entry": "CLI",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "use": "Use Qwen to work on code in a terminal or editor."
+    },
+    {
+      "name": "Ragas",
+      "category": "Evaluation and tracing",
+      "entry": "Python",
+      "url": "https://github.com/vibrantlabsai/ragas",
+      "use": "Score retrieval quality and how well answers use their supplied context."
+    },
+    {
+      "name": "RAGFlow",
+      "category": "Retrieval and memory",
+      "entry": "Web",
+      "url": "https://github.com/infiniflow/ragflow",
+      "use": "Ingest documents and inspect the source material behind retrieved answers."
+    },
+    {
+      "name": "React 19",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://react.dev/",
+      "use": "Build interactive web interfaces from reusable components."
+    },
+    {
+      "name": "Redis",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://redis.io/",
+      "use": "Cache responses and queue jobs in memory."
+    },
+    {
+      "name": "Remotion",
+      "category": "Voice and media",
+      "entry": "React",
+      "url": "https://github.com/remotion-dev/remotion",
+      "use": "Render a parameterized video from data and React components."
+    },
+    {
+      "name": "Rolldown",
+      "category": "Build and test",
+      "entry": "Supporting",
+      "url": "https://rolldown.rs/",
+      "use": "Bundle JavaScript and TypeScript applications."
+    },
+    {
+      "name": "Ruff",
+      "category": "Software delivery",
+      "entry": "CLI",
+      "url": "https://github.com/astral-sh/ruff",
+      "use": "Lint and format Python changes before review."
+    },
+    {
+      "name": "rust-embed",
+      "category": "Build and test",
+      "entry": "Supporting",
+      "url": "https://docs.rs/rust-embed/latest/rust_embed/",
+      "use": "Bundle static files inside a Rust executable."
+    },
+    {
+      "name": "RustFS",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://github.com/rustfs/rustfs",
+      "use": "Host S3-compatible object storage on your own infrastructure."
+    },
+    {
+      "name": "SearXNG",
+      "category": "Search and research",
+      "entry": "Service",
+      "url": "https://github.com/searxng/searxng",
+      "use": "Host a metasearch endpoint that combines results from multiple engines."
+    },
+    {
+      "name": "SGLang",
+      "category": "Inference and execution",
+      "entry": "Service",
+      "url": "https://github.com/sgl-project/sglang",
+      "use": "Serve models for workloads that reuse substantial prompt prefixes."
+    },
+    {
+      "name": "smolagents",
+      "category": "Agent frameworks",
+      "entry": "Python",
+      "url": "https://github.com/huggingface/smolagents",
+      "use": "Experiment with agents that express their actions as short code snippets."
+    },
+    {
+      "name": "SQLite",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://sqlite.org/",
+      "use": "Store application data locally in a single database file."
+    },
+    {
+      "name": "SQLx",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://github.com/transact-rs/sqlx",
+      "use": "Run asynchronous SQL queries from Rust."
+    },
+    {
+      "name": "Stagehand",
+      "category": "Browsers and devices",
+      "entry": "SDK",
+      "url": "https://github.com/browserbase/stagehand",
+      "use": "Mix scripted browser steps with natural-language actions and typed extraction."
+    },
+    {
+      "name": "Stats",
+      "category": "Desktop utilities",
+      "entry": "Supporting",
+      "url": "https://github.com/exelban/stats",
+      "use": "Monitor macOS system resource use in the menu bar."
+    },
+    {
+      "name": "Superpowers",
+      "category": "Software delivery",
+      "entry": "Skills",
+      "url": "https://github.com/obra/superpowers",
+      "use": "Guide a coding agent through specification, planning, tests and review."
+    },
+    {
+      "name": "SwiftUI",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://developer.apple.com/swiftui/",
+      "use": "Build native interfaces for Apple platforms."
+    },
+    {
+      "name": "Symphony",
+      "category": "Software delivery",
+      "entry": "Service",
+      "url": "https://github.com/openai/symphony",
+      "use": "Turn issue tracker work into separate agent runs with per-task workspaces."
+    },
+    {
+      "name": "T3 Code",
+      "category": "Coding agents",
+      "entry": "App",
+      "url": "https://github.com/pingdotgg/t3code",
+      "use": "Start a coding session on your machine and follow it from another device."
+    },
+    {
+      "name": "Tailscale",
+      "category": "Hosting and networking",
+      "entry": "Supporting",
+      "url": "https://tailscale.com/docs/",
+      "use": "Connect devices across networks for remote access to local services."
+    },
+    {
+      "name": "Tailwind CSS v4",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://tailwindcss.com/",
+      "use": "Style web interfaces with utility classes."
+    },
+    {
+      "name": "TanStack Query",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://tanstack.com/query",
+      "use": "Fetch, cache and synchronize server data in web applications."
+    },
+    {
+      "name": "TanStack Router",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://tanstack.com/router",
+      "use": "Define type-safe routes for web applications."
+    },
+    {
+      "name": "TanStack Start",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://tanstack.com/start",
+      "use": "Build full-stack web applications with TanStack Router."
+    },
+    {
+      "name": "Tavily MCP",
+      "category": "Search and research",
+      "entry": "MCP",
+      "url": "https://github.com/Tavily-AI/tavily-mcp",
+      "use": "Combine a web query with follow-up extraction from selected results."
+    },
+    {
+      "name": "Temporal",
+      "category": "Workflow automation",
+      "entry": "SDK",
+      "url": "https://github.com/temporalio/temporal",
+      "use": "Resume a durable workflow after a worker restarts or a long wait."
+    },
+    {
+      "name": "tmux",
+      "category": "Inference and execution",
+      "entry": "CLI",
+      "url": "https://github.com/tmux/tmux",
+      "use": "Reconnect to a terminal job after a remote session disconnects."
+    },
+    {
+      "name": "Tokio",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://tokio.rs/",
+      "use": "Schedule asynchronous tasks and network operations in Rust."
+    },
+    {
+      "name": "Tone UI",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://github.com/realchendahuang/tonenote",
+      "use": "Share design tokens between application interfaces and coding agents."
+    },
+    {
+      "name": "tsrs",
+      "category": "Build and test",
+      "entry": "Supporting",
+      "url": "https://github.com/oxc-project/tsrs",
+      "use": "Check TypeScript code with a Rust port of the TypeScript 7 type checker."
+    },
+    {
+      "name": "UI UX Pro Max",
+      "category": "Software delivery",
+      "entry": "Skills",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "use": "Give a coding assistant design guidance for web and mobile interfaces."
+    },
+    {
+      "name": "Unstructured",
+      "category": "Documents and data",
+      "entry": "Python",
+      "url": "https://github.com/Unstructured-IO/unstructured",
+      "use": "Partition varied file formats into elements before indexing them."
+    },
+    {
+      "name": "utoipa",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://github.com/juhaku/utoipa",
+      "use": "Generate OpenAPI documentation from Rust application code."
+    },
+    {
+      "name": "UU Remote",
+      "category": "Desktop utilities",
+      "entry": "Supporting",
+      "url": "https://apps.apple.com/cn/app/uu%E8%BF%9C%E7%A8%8B-%E6%B5%81%E7%95%85%E5%8F%AF%E9%9D%A0-%E5%B0%B1%E6%98%AF%E5%A5%BD%E7%94%A8/id1642306791",
+      "use": "Access a remote desktop from another device."
+    },
+    {
+      "name": "uv",
+      "category": "Build and test",
+      "entry": "Supporting",
+      "url": "https://docs.astral.sh/uv/guides/scripts/",
+      "use": "Manage Python environments and run dependency-declared scripts."
+    },
+    {
+      "name": "Valkey",
+      "category": "Storage and queues",
+      "entry": "Supporting",
+      "url": "https://valkey.io/",
+      "use": "Keep shared caches and job queues in memory."
+    },
+    {
+      "name": "Vite+",
+      "category": "Build and test",
+      "entry": "Supporting",
+      "url": "https://github.com/voidzero-dev/vite-plus",
+      "use": "Build, test and check web projects with one toolchain."
+    },
+    {
+      "name": "Vitest",
+      "category": "Build and test",
+      "entry": "Supporting",
+      "url": "https://vitest.dev/",
+      "use": "Run JavaScript and TypeScript unit tests."
+    },
+    {
+      "name": "vLLM",
+      "category": "Inference and execution",
+      "entry": "Service",
+      "url": "https://github.com/vllm-project/vllm",
+      "use": "Batch concurrent generation requests behind a model serving endpoint."
+    },
+    {
+      "name": "Wails v3",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://v3.wails.io/",
+      "use": "Build desktop apps with Go and a web interface."
+    },
+    {
+      "name": "Wasmtime",
+      "category": "Hosting and networking",
+      "entry": "Supporting",
+      "url": "https://docs.wasmtime.dev/security.html",
+      "use": "Run WebAssembly plugins with an explicitly configured host environment."
+    },
+    {
+      "name": "WeChat Input",
+      "category": "Desktop utilities",
+      "entry": "Supporting",
+      "url": "https://apps.apple.com/cn/app/%E5%BE%AE%E4%BF%A1%E8%BE%93%E5%85%A5%E6%B3%95/id1618175312",
+      "use": "Dictate instructions with voice input."
+    },
+    {
+      "name": "Whisper",
+      "category": "Voice and media",
+      "entry": "Python",
+      "url": "https://github.com/openai/whisper",
+      "use": "Transcribe a recording before passing the text to a research agent."
+    },
+    {
+      "name": "Windmill",
+      "category": "Workflow automation",
+      "entry": "Web",
+      "url": "https://github.com/Windmill-Labs/windmill",
+      "use": "Turn scripts into scheduled jobs and internal tools with forms."
+    },
+    {
+      "name": "Zed",
+      "category": "Coding agents",
+      "entry": "IDE",
+      "url": "https://github.com/zed-industries/zed",
+      "use": "Work with agents inside a collaborative editor that supports external agents."
+    },
+    {
+      "name": "Zod",
+      "category": "Application frameworks",
+      "entry": "Supporting",
+      "url": "https://zod.dev/",
+      "use": "Validate incoming data against TypeScript schemas."
+    },
+    {
+      "name": "Zotero MCP",
+      "category": "Search and research",
+      "entry": "MCP",
+      "url": "https://github.com/54yyyu/zotero-mcp",
+      "use": "Search papers and work with annotations in your existing Zotero library."
+    }
+  ]
+}

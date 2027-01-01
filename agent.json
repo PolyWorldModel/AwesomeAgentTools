@@ -1,0 +1,137 @@
+{
+  "name": "AwesomeAgentTools",
+  "edition": 2026,
+  "purpose": "Choose a tool for a specific step in the user's task.",
+  "catalog": "catalog.json",
+  "languages": {
+    "en": "i18n/en.json",
+    "zh-CN": "i18n/zh-CN.json",
+    "ja": "i18n/ja.json",
+    "ko": "i18n/ko.json"
+  },
+  "lookup": [
+    "Read catalog.json relative to this file. No installation is needed to look up tools.",
+    "Look up the task key in the language file under tasks by title, request or keyword. Follow the matching tasks entry in this file. Apply it to the user's inputs, not the illustrated result.",
+    "Match the task to a category and use. Check entry for a compatible interface and url for the official project. Supporting entries are infrastructure or equipment.",
+    "For a localized description, look up uses[tool.name] in the requested language file. English descriptions are in the catalog."
+  ],
+  "use": [
+    "Prefer a tool already available to the user. If one is missing, use the task examples below or search the full catalog. Recommend the best fit for the input, desired output and constraints.",
+    "Check availability and requirements before use. A listing does not install a tool or grant access. Ask before installing, authorizing access or incurring a charge.",
+    "If the task is to get work done, use available authorized tools and verify the result. If the task is to choose a tool, give a brief reason and its official URL.",
+    "If asked to learn the repository, verify that a sample entry can be read. Do not claim future recall unless the host supports it and the reference was saved with permission."
+  ],
+  "tasks": {
+    "trip": {
+      "goal": "Build a travel itinerary from flight and hotel confirmations.",
+      "tools": {
+        "Himalaya": "Read an available mailbox or a local Maildir.",
+        "Google Workspace MCP": "Use an authorized Gmail connection."
+      },
+      "deliver": "Sort by local time, cite the confirmations and omit duplicates, cancellations and superseded bookings."
+    },
+    "video": {
+      "goal": "Cut a standalone 30-second interview highlight with Chinese subtitles.",
+      "tools": {
+        "faster-whisper": "Transcribe locally and select a complete exchange by timestamp.",
+        "Whisper": "Transcribe speech and locate complete thoughts with timestamps.",
+        "FFmpeg": "Trim the selected interval and add timed subtitles."
+      },
+      "deliver": "Review the transcript, translate if necessary, and verify clip length, speech and subtitle timing."
+    },
+    "orders": {
+      "goal": "Compare store orders by sales channel for two weeks.",
+      "tools": {
+        "DuckDB": "Combine CSV exports and aggregate comparable weeks by sales channel."
+      },
+      "deliver": "Check duplicates and cancellations. Report channel deltas, the largest drop and the reconciled total."
+    },
+    "web": {
+      "goal": "Diagnose an unresponsive submit button.",
+      "tools": {
+        "Chrome DevTools MCP": "Compare click and submit events with the outgoing request and response."
+      },
+      "deliver": "Use a test form. Distinguish a missed click, a missing request and an HTTP error. Report the observed evidence."
+    }
+  },
+  "examples": [
+    {
+      "task": "Read a paper",
+      "options": [
+        {
+          "when": "equations and tables in a PDF",
+          "tool": "MinerU"
+        },
+        {
+          "when": "sections from the original LaTeX",
+          "tool": "arXiv MCP"
+        }
+      ]
+    },
+    {
+      "task": "Browse the web",
+      "options": [
+        {
+          "when": "text from one URL",
+          "tool": "Jina Reader"
+        },
+        {
+          "when": "clicks and form interactions",
+          "tool": "Agent Browser"
+        }
+      ]
+    },
+    {
+      "task": "Connect an app",
+      "options": [
+        {
+          "when": "existing connectors",
+          "tool": "Composio"
+        },
+        {
+          "when": "your own Python functions",
+          "tool": "FastMCP"
+        }
+      ]
+    },
+    {
+      "task": "Remember context",
+      "options": [
+        {
+          "when": "user preferences",
+          "tool": "Mem0"
+        },
+        {
+          "when": "relationships that change over time",
+          "tool": "Graphiti"
+        }
+      ]
+    },
+    {
+      "task": "Run generated code",
+      "options": [
+        {
+          "when": "managed sandboxes",
+          "tool": "E2B"
+        },
+        {
+          "when": "self-hosted sandboxes",
+          "tool": "OpenSandbox"
+        }
+      ]
+    },
+    {
+      "task": "Investigate a failure",
+      "options": [
+        {
+          "when": "a trace of one run",
+          "tool": "Langfuse"
+        },
+        {
+          "when": "a repeatable regression test",
+          "tool": "Promptfoo"
+        }
+      ]
+    }
+  ]
+}

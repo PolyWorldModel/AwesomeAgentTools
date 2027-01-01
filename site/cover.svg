@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="318" viewBox="0 0 1200 318" role="img" aria-label="Awesome Agent Tools, 2026 edition">
+<title>Awesome Agent Tools · 2026 edition</title>
+<defs><clipPath id="side"><path d="M614 0H1200V318H614Z"/></clipPath></defs>
+<path fill="#f1eee7" d="M0 0H1200V318H0Z"/>
+<g fill="#232323" font-family="Arial,Helvetica,sans-serif">
+<circle cx="63" cy="51" r="6" fill="#fb9400"/>
+<text x="84" y="58" font-size="19" letter-spacing="1.5" font-family="monospace">POLYWORLDMODEL / 2026 EDITION</text>
+<text x="50" y="165" font-size="94" font-weight="600" letter-spacing="-5">Awesome</text>
+<text x="50" y="255" font-size="94" font-weight="600" letter-spacing="-5">Agent Tools<tspan fill="#ef8f00">.</tspan></text>
+</g>
+<g clip-path="url(#side)">
+<path d="M614 0H1200V318H614Z" fill="#232323"/>
+<g transform="translate(903,159)" font-family="monospace" fill="#f1eee7">
+<circle r="6" fill="#ff9a00"/>
+<circle r="26" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r0" d="M-26 0A26 26 0 1 0 26 0A26 26 0 1 0 -26 0" fill="none"/>
+<text xml:space="preserve" font-size="11.0" transform="rotate(9)" dy="3.6" opacity="0.82" letter-spacing="1"><textPath xlink:href="#r0">AWESOME AGENT TOOLS </textPath></text>
+<circle r="52" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r1" d="M-52 0A52 52 0 1 0 52 0A52 52 0 1 0 -52 0" fill="none"/>
+<text xml:space="preserve" font-size="11.8" transform="rotate(56)" dy="3.9" opacity="0.99" letter-spacing="1"><textPath xlink:href="#r1">BUILD   RUN   EVALUATE    BUILD   RUN  </textPath></text>
+<circle r="78" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r2" d="M-78 0A78 78 0 1 0 78 0A78 78 0 1 0 -78 0" fill="none"/>
+<text xml:space="preserve" font-size="12.7" transform="rotate(103)" dy="4.2" opacity="0.55" letter-spacing="1"><textPath xlink:href="#r2">BROWSER   SEARCH   MEMORY    BROWSER   SEARCH   MEMORY  </textPath></text>
+<circle r="104" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r3" d="M-104 0A104 104 0 1 0 104 0A104 104 0 1 0 -104 0" fill="none"/>
+<text xml:space="preserve" font-size="13.6" transform="rotate(150)" dy="4.5" opacity="0.88" letter-spacing="1"><textPath xlink:href="#r3">AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AW</textPath></text>
+<circle r="130" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r4" d="M-130 0A130 130 0 1 0 130 0A130 130 0 1 0 -130 0" fill="none"/>
+<text xml:space="preserve" font-size="14.4" transform="rotate(197)" dy="4.8" opacity="0.82" letter-spacing="1"><textPath xlink:href="#r4">CLI    SDK    MCP    CLI    SDK    MCP    CLI    SDK    MCP    CLI    SDK    MCP   </textPath></text>
+<circle r="156" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r5" d="M-156 0A156 156 0 1 0 156 0A156 156 0 1 0 -156 0" fill="none"/>
+<text xml:space="preserve" font-size="15.2" transform="rotate(244)" dy="5.0" opacity="0.99" letter-spacing="1"><textPath xlink:href="#r5">POLYWORLDMODEL    2026    POLYWORLDMODEL    2026    POLYWORLDMODEL    2026    POLYWORLDMODEL   </textPath></text>
+<circle r="182" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r6" d="M-182 0A182 182 0 1 0 182 0A182 182 0 1 0 -182 0" fill="none"/>
+<text xml:space="preserve" font-size="16.1" transform="rotate(291)" dy="5.3" opacity="0.55" letter-spacing="1"><textPath xlink:href="#r6">AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT</textPath></text>
+<circle r="208" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r7" d="M-208 0A208 208 0 1 0 208 0A208 208 0 1 0 -208 0" fill="none"/>
+<text xml:space="preserve" font-size="16.9" transform="rotate(338)" dy="5.6" opacity="0.88" letter-spacing="1"><textPath xlink:href="#r7">BUILD   RUN   EVALUATE    BUILD   RUN   EVALUATE    BUILD   RUN   EVALUATE    BUILD   RUN   EVALUATE    BUILD   RU</textPath></text>
+<circle r="234" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r8" d="M-234 0A234 234 0 1 0 234 0A234 234 0 1 0 -234 0" fill="none"/>
+<text xml:space="preserve" font-size="17.8" transform="rotate(25)" dy="5.9" opacity="0.82" letter-spacing="1"><textPath xlink:href="#r8">BROWSER   SEARCH   MEMORY    BROWSER   SEARCH   MEMORY    BROWSER   SEARCH   MEMORY    BROWSER   SEARCH   MEMORY    BROWSER</textPath></text>
+<circle r="260" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r9" d="M-260 0A260 260 0 1 0 260 0A260 260 0 1 0 -260 0" fill="none"/>
+<text xml:space="preserve" font-size="18.6" transform="rotate(72)" dy="6.2" opacity="0.99" letter-spacing="1"><textPath xlink:href="#r9">AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT T</textPath></text>
+<circle r="286" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r10" d="M-286 0A286 286 0 1 0 286 0A286 286 0 1 0 -286 0" fill="none"/>
+<text xml:space="preserve" font-size="19.5" transform="rotate(119)" dy="6.4" opacity="0.55" letter-spacing="1"><textPath xlink:href="#r10">CLI    SDK    MCP    CLI    SDK    MCP    CLI    SDK    MCP    CLI    SDK    MCP    CLI    SDK    MCP    CLI    SDK    MCP    CLI    SDK </textPath></text>
+<circle r="312" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r11" d="M-312 0A312 312 0 1 0 312 0A312 312 0 1 0 -312 0" fill="none"/>
+<text xml:space="preserve" font-size="20.4" transform="rotate(166)" dy="6.7" opacity="0.88" letter-spacing="1"><textPath xlink:href="#r11">POLYWORLDMODEL    2026    POLYWORLDMODEL    2026    POLYWORLDMODEL    2026    POLYWORLDMODEL    2026    POLYWORLDMODEL    2026    POLYWORLDMODE</textPath></text>
+<circle r="338" fill="none" stroke="#9b9b9b" stroke-width="1.5" stroke-dasharray="1 10" opacity=".55"/>
+<path id="r12" d="M-338 0A338 338 0 1 0 338 0A338 338 0 1 0 -338 0" fill="none"/>
+<text xml:space="preserve" font-size="21.2" transform="rotate(213)" dy="7.0" opacity="0.82" letter-spacing="1"><textPath xlink:href="#r12">AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGENT TOOLS    AWESOME AGE</textPath></text>
+</g></g></svg>

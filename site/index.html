@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="@LANG@">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="@meta@"
+    />
+    <title>AwesomeAgentTools — @edition@</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="navinner">
+          <button class="logo" data-fn="home" aria-label="@home@">
+            <canvas width="60" height="60" id="seal"></canvas></button
+          ><button id="menu" data-fn="menu">@menu@ <b>+</b></button>
+          <div class="links">
+            <button data-fn="index">@tools@</button><button data-fn="repo">@repo@</button
+            ><button data-fn="compare">@compare@</button><button data-fn="stack" class="lit">@Stack@</button
+            ><button data-fn="json">JSON</button><button data-fn="more">@more@</button>
+          </div>
+        </div>
+      </nav>
+      <select id="language" aria-label="@language@">@OPTIONS@</select>
+    </header>
+    <button id="mini" data-fn="map" aria-label="@map@">
+      <canvas width="192" height="108" id="minimap"></canvas>
+    </button>
+    <main>
+      <section id="hero">
+        <div class="lead">
+          <div class="copy">
+            <p class="eyebrow">AwesomeAgentTools / @edition@.</p>
+            <h1>@head1@<br />@head2@</h1>
+            <div class="intro">@intro@</div>
+            <div class="ctas">
+              <button class="ticket" data-fn="index">
+                <span>@all@</span><span class="lit">@tool@</span></button
+              ><button class="second" data-fn="json">@get@ ↓</button>
+            </div>
+          </div>
+          <button id="dive" data-fn="index"><i></i>@scroll@</button>
+        </div>
+        <div class="art">
+          <canvas
+            id="wheel"
+            tabindex="0"
+            role="button"
+            aria-label="@pause@"
+            aria-pressed="false"
+          ></canvas>
+        </div>
+      </section>
+      <section id="index">
+        <div class="texture" aria-hidden="true"></div>
+        <div class="column">
+          <h2>@find@</h2>
+          <div class="control">
+            <div class="tabs">
+              <button id="core" class="selected">@tool@ (@COUNT@)</button
+              ><button id="stack">@Stack@ (@STACK@)</button>
+            </div>
+            <label class="field"
+              ><input
+                id="q"
+                type="search"
+                placeholder="@search@"
+                autocomplete="off"
+                aria-label="@search@"
+              /><kbd>/</kbd></label
+            >
+            <select id="category" aria-label="@category@"></select
+            ><select id="entry" aria-label="@interface@"></select>
+            <div class="stats">
+              <span id="count" aria-live="polite"></span><button id="reset">@reset@ ↺</button>
+            </div>
+            <button data-fn="compare" class="buttonlight">@byTask@ ↗</button>
+          </div>
+        </div>
+        <div id="rows"></div>
+      </section>
+      <footer>
+        <button data-fn="home">AwesomeAgentTools ↑</button><a href="@DISCORD@" target="_blank" rel="noopener noreferrer">@discord@ ↗</a><button data-fn="Credits">@credits@</button
+        ><button data-fn="more">@resources@ ↗</button>
+      </footer>
+    </main>
+    <button id="learn" data-fn="more"><span>@learn@</span><b>+</b></button>
+    <dialog id="panel">
+      <div class="bar">
+        <button id="back" aria-label="@back@">←</button><span>AwesomeAgentTools / @YEAR@</span
+        ><button id="close" aria-label="@close@">×</button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+    <script>
+      const [data, sections, support, pairs, docs, files, labels, catalogName, scenarios] = DATA_HERE;
+    </script>
+    <script src="app.js"></script>
+  </body>
+</html>
